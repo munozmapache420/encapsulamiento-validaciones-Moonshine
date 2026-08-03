@@ -17,4 +17,6 @@ echo "Categoría: ".$producto->getCategoria()."<br>";
 echo "Precio: $".$producto->getPrecio()."<br>";
 echo "Stock: ".$producto->getStock()."<br>";
 
+echo "producto" . $producto->setStock(0) . "</br>";
+echo "valor" . $producto->setPrecio(0);
 ?>

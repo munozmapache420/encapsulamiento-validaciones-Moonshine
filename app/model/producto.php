@@ -50,7 +50,7 @@ class Producto{
         if(is_string($marca) && trim($marca) != ""){
             $this->marca = $marca;
         }else{
-            echo "Error: La marca no puede estar vacía.<br>";
+            echo "Error 404!: La marca no puede estar vacía.<br>";
         }
     }
 
@@ -63,7 +63,7 @@ class Producto{
     }
 
     public function setPrecio($precio){
-        if(is_numeric($precio) && $precio > 0 && trim($precio)){
+        if(is_numeric($precio) && $precio > 0 && trim($precio) !== ""){
             $this->precio = $precio;
         }else{
             echo "Error 404!: El precio debe ser mayor que cero.<br>";
@@ -71,10 +71,10 @@ class Producto{
     }
 
     public function setStock($stock){
-        if(is_int($stock) && $stock >= 0 && trim($stock)){
+        if(is_int($stock) && $stock > 0 && trim($stock) !== ""){
             $this->stock = $stock;
         }else{
-            echo "Error 404: stock no puede ser negativo";
+            echo "Error 404!: stock no puede ser negativo";
         }
     }
 
