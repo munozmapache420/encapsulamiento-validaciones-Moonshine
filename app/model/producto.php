@@ -66,7 +66,7 @@ class Producto{
         if(is_numeric($precio) && $precio > 0 && trim($precio)){
             $this->precio = $precio;
         }else{
-            echo "Error: El precio debe ser mayor que cero.<br>";
+            echo "Error 404!: El precio debe ser mayor que cero.<br>";
         }
     }
 
@@ -74,7 +74,7 @@ class Producto{
         if(is_int($stock) && $stock >= 0 && trim($stock)){
             $this->stock = $stock;
         }else{
-            echo "Error: El stock no puede ser negativo.<br>";
+            echo "Error 404: stock no puede ser negativo";
         }
     }
 
